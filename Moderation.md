@@ -26,5 +26,5 @@ Unbans a user from the guild.
 ## mute <user> <duration> <reason>
 Mutes a user from talking in chat, same time formats as in the ```!tempban``` command.
 ## unmute <user> (reason)
-
+Removes a currently existing mute from a user.
 
