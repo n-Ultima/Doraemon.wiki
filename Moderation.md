@@ -13,7 +13,7 @@ Purges messages in the current channel sent by a specific user.
 Kicks the user for the specified reason from the guild. DM's them the reason.
 ## warn <user> <reason>
 Warns a user for the specified reason. This will also DM the user a message detailing the warn, like the reason.
-##ban <user> <reason>
+## ban <user> <reason>
 Bans the user from the guild, and notifies them via DM.
 ## [OVERLOAD] <userId> <reason>
 You can provide a userId here instead of a mention, allowing for bans to be placed on users even if they aren't in the guild, however, the bot will not attempt to DM the user.
