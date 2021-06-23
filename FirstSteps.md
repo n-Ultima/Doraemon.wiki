@@ -20,10 +20,21 @@ Configuration settings are set within ```config.json.example```, located in ```D
 * MainGuildId - The ID of the guild you will be running Doraemon in mainly. This is used for setting up the Mute role in all of your channels.
 * Prefix - This is what the default command prefix should be! You can change this to whatever you like.
 * PromotionRoleId - The role users can be promoted to using the ```PromotionModule```. 
+* StaffRoleId - The role that all of your Staff members have, such as a generic ```Staff``` role.
+
 ### Log Configs
 * ModLogChannelId - Logs all Moderator actions that are actioned using Doraemon.
 * UserJoinedLogChannelId - Logs all user joins.
 * MessageLogChanneId - Where messages that are either edited or deleted are sent to.
 * PromotionLogChannelId - The channel where user promotions will be logged.
+
+### Database
+I tried to make the bot as easy as possible to use, there's one thing you have to do yourself though. I'll walk you through it:
+1. Download <a href=https://www.pgadmin.org/download/> pgAdmin </a>. This will allow you to have a user-interface to use your postgres database required for Doraemon.
+2. Connect to the database in pgAdmin, then, open the ```Query Tool```. Here, run the following query:
+```
+CREATE EXTENSION citext;
+```
+This is the only thing you have to run here. This will allow certain columns for things like Tag names, Guild names, etc, to be case-insensitive.
 
 If this has been setup, you can start the bot, to learn how, view <a href=https://github.com/n-Ultima/Doraemon/wiki/Starting> this wiki page </a>!
