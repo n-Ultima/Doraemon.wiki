@@ -28,7 +28,7 @@ Configuration settings are set within ```config.json.example```, located in ```D
 * MessageLogChanneId - Where messages that are either edited or deleted are sent to.
 * PromotionLogChannelId - The channel where user promotions will be logged.
 
-### Database
+## Database
 I tried to make the bot as easy as possible to use, there's one thing you have to do yourself though. I'll walk you through it:
 1. Download <a href=https://www.pgadmin.org/download/> pgAdmin </a>. This will allow you to have a user-interface to use your postgres database required for Doraemon.
 2. Connect to the database in pgAdmin, then, open the ```Query Tool```. Here, run the following query:
@@ -37,4 +37,13 @@ CREATE EXTENSION citext;
 ```
 This is the only thing you have to run here. This will allow certain columns for things like Tag names, Guild names, etc, to be case-insensitive.
 
+Now, open a Command-Line tool, and cd (change directory) into the ```Doraemon.Data``` folder. There, you need to run the following command:
+```
+dotnet tool install --global dotnet-ef
+```
+This will install the Entity Framework Command-Line tools into your computer. We can use this to add migrations, and most importantly, interact with the database. However, you only need to run one command:
+```
+dotnet ef database update
+```
+This will automatically setup your postgres database to have all the tables required.
 If this has been setup, you can start the bot, to learn how, view <a href=https://github.com/n-Ultima/Doraemon/wiki/Starting> this wiki page </a>!
