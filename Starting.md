@@ -2,7 +2,11 @@ Doraemon starts via a modded ```IHostBuilder```, where we use ```Discord.Addons.
 
 # Start your instance of Doraemon!
 
-Simply CD into the Doraemon directory, and run this command:
+Simply CD into the directory that contains `Doraemon.sln` then, if applicable, you can run:
+```
+sh runDoraemon.sh
+```
+This will do all the steps below for you, including pull any updates from the repository.
 ```
 dotnet build -c Release
 ```
