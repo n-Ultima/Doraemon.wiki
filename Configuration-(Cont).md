@@ -24,6 +24,7 @@ InfractionView - View Infractions
 InfractionCreate - Create Infractions
 InfractionDelete - Delete Infractions
 InfractionUpdate - Update Infractions
+BypassAutomoderation - Bypass all automoderation related checks to messages.
 ModmailManage - Manage modmail tickets
 PromotionRead - See ongoing promotions
 PromotionStart - Start campaigns for other users
