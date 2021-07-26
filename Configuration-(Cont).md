@@ -1,23 +1,26 @@
 # Configuration Options(Continued)
 As Doraemon is very advanced, there are a lot of things to configure! These include:
-* Role claims/User claims
+* Autherization Claims
 * Punishment escalations
 
 I'll walk you through how to set all this up!
 * Note, please make sure your Postgres Database is up and running, and that your bot is able to start.
 
-## Role Claims
-Role claims are different "claims" that each role has. For example, your "Moderator" role should have the "InfractionCreate" claim. Or say you have an alt account that you want to have every claim.
-### Commands:
-To add a claim to a role, use this command:
+## Authorization Claims
+Authorization Claims are permissions inside of Doraemon. To execute any action, claims are needed except for a few, like use tags.
+Claims can be assigned and removed by anyone with the "AuthorizationManage" claim. Note that the bot, and the guild owner automatically posses every claim.
+### Adding Claims
 ```
-role claims add <role> <claim>
+auth claims add <User|Role> <Claim>
+// Example with User: !auth claims add @Ultima InfractionCreate
+// Example with Role: !auth claims add @Staff InfractionUpdate
 ```
-To add a claim to a user, use this command:
+### Removing Claims
 ```
-user claims add <user> <claim>
-```
-Then it's just vice versa for removing claims, using ```remove``` instead of ```add```.
+auth claims remove <User|Role> <Claim>
+// Example with User: !auth claims remove @Ultima InfractionCreate
+// Example with Role: !auth claims remove @Staff InfractionUpdate
+
 Valid Claims:
 ```
 InfractionView - View Infractions
