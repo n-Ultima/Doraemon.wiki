@@ -1,0 +1,1 @@
+Join the <a href=https://discord.gg/kdmJJWNVvp> Discord Server </a> for support regarding Doraemon!
