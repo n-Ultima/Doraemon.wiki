@@ -38,6 +38,14 @@ public ulong AuthorId {get; set;}
 
 public string Content {get; set;}
 ```
+### Modmail Snippet
+```cs
+public long Id {get; set;}
+
+public string Name {get; set;}
+
+public string Content {get; set;}
+```
 ### Punishment Escalation Configuration
 ```cs
 public ulong Id {get; set;}
