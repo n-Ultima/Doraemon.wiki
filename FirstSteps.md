@@ -10,7 +10,7 @@ If all of these have been met, then you can move on to opening the ```Doraemon.s
 
 # Setting the Configuration
 ## Config File
-Configuration settings are set within ```config.json.example```, located in ```Doraemon.Data```.
+Configuration settings are set within ```config.json.example```, located in ```Doraemon.Data```. Moderation-related configs are set within ```moderationConfig.json.example``` within the same directory.
 > Make sure that config.json's properties are set to "Copy if Newer" inside your properties.
 
 ## List of Configuration Options
@@ -22,7 +22,11 @@ Configuration settings are set within ```config.json.example```, located in ```D
 * PromotionRoleId - The role users can be promoted to using the ```PromotionModule```. 
 * StaffRoleId - The role that all of your Staff members have, such as a generic ```Staff``` role.
 * ModmailCategoryId - The category ID that modmail tickets should be created in.
-
+## Moderation Config
+* BanMessage - What should be sent to a user upon being banned. The ```{0}``` arguments are what specify the guild name, and reason. You can add anything after that.
+* SpamMessageCountPerUser - How many message a user can send within the ```SpamMessageTimeout``` to be counted as someone who is spamming.
+* SpamMessageTimeout - How many seconds should the ```SpamMessageCountPerUser``` be reset.
+* RestrictedWords - An array of words that if a user sends, they will be warned for NSFW language.
 ### Log Configs
 * ModLogChannelId - Logs all Moderator actions that are actioned using Doraemon.
 * UserJoinedLogChannelId - Logs all user joins.
