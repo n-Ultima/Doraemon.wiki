@@ -20,7 +20,6 @@ Configuration settings are set within ```config.json.example```, located in ```D
 * MainGuildId - The ID of the guild you will be running Doraemon in mainly. This is used for setting up the Mute role in all of your channels.
 * Prefix - This is what the default command prefix should be! You can change this to whatever you like.
 * PromotionRoleId - The role users can be promoted to using the ```PromotionModule```. 
-* StaffRoleId - The role that all of your Staff members have, such as a generic ```Staff``` role.
 * ModmailCategoryId - The category ID that modmail tickets should be created in.
 ## Moderation Config
 * BanMessage - What should be sent to a user upon being banned. The ```{0}``` arguments are what specify the guild name, and reason. You can add anything after that.
