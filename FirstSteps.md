@@ -21,6 +21,7 @@ Configuration settings are set within ```config.json.example```, located in ```D
 * Prefix - This is what the default command prefix should be! You can change this to whatever you like.
 * PromotionRoleId - The role users can be promoted to using the ```PromotionModule```. 
 * ModmailCategoryId - The category ID that modmail tickets should be created in.
+* ReplyToThreadsWithoutCommand - "true" or "false" without the quotes. If true, you can reply to threads without the use of commands. If false, you will have to use the `reply` command to reply to modmail threads.
 ## Moderation Config
 * BanMessage - What should be sent to a user upon being banned. The ```{0}``` arguments are what specify the guild name, and reason. You can add anything after that.
 * SpamMessageCountPerUser - How many message a user can send within the ```SpamMessageTimeout``` to be counted as someone who is spamming.
